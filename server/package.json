@@ -1,0 +1,28 @@
+{
+  "name": "vsla-server",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "debug": "node --inspect src/index.js",
+    "test": "node scripts/db-migration-test.js && node scripts/smoke.js && node scripts/mtn-test.js && node scripts/airtel-test.js",
+    "migrate:mariadb": "node scripts/migrate-sqlite-to-mariadb.js",
+    "momo:sandbox": "node scripts/momo-sandbox-setup.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^12.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "express-rate-limit": "^7.4.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.26.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

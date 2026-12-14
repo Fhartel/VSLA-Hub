@@ -1,0 +1,17 @@
+{
+  "name": "vsla-hub",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix app install",
+    "start": "npm --prefix app run start",
+    "server": "npm --prefix server run dev",
+    "web": "npm --prefix app run web",
+    "android": "npm --prefix app run android",
+    "ios": "npm --prefix app run ios",
+    "test": "npm --prefix server test",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "prettier": "^3.10.1"
+  }
+}

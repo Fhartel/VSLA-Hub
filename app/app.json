@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "VSLA Hub",
+    "slug": "vsla-hub",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "vslahub",
+    "userInterfaceStyle": "light",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.vslahub"
+    },
+    "android": {
+      "package": "com.example.vslahub"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-status-bar",
+      "expo-font"
+    ]
+  }
+}
